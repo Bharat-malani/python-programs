@@ -1,0 +1,1 @@
+# print all oddd no form 1 to 20
