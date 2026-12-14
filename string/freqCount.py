@@ -6,6 +6,17 @@ for ch in s:
 
 print(freq)
 
+
+# Printing first non repeating character
+first = []
+for ch, count in freq.items():
+    if count == 1:
+        first.append(ch)
+print("First non repeating character : ", first[0])
+
+
+
+# Counting duplicates
 duplicates = [ch for ch, count in freq.items() if count > 1]
 print(duplicates)
 '''
@@ -20,10 +31,6 @@ for ch in s:
 
 print("Duplicates : ",duplicate)
 '''
-
-
-
-
 
 # from collections import Counter
 
