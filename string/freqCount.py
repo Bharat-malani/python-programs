@@ -6,6 +6,22 @@ for ch in s:
 
 print(freq)
 
+duplicates = [ch for ch, count in freq.items() if count > 1]
+print(duplicates)
+'''
+OR
+seen = set()
+duplicate = []
+
+for ch in s:
+    if ch in seen and ch not in duplicate:
+        duplicate.append(ch)
+    seen.add(ch)
+
+print("Duplicates : ",duplicate)
+'''
+
+
 
 
 
