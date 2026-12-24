@@ -6,4 +6,4 @@ for num in a[1:]:
     current_sum = max(num, current_sum + num)
     max_sum = max(max_sum, current_sum)
     
-print("Max sum is : ", max_sum)
+print("Max sum : ", max_sum)
